@@ -11,7 +11,7 @@ Incremental development
 
 - [**4_Spring_Microservices**](https://github.com/marekd6/ISA_Instruments_Spring_Boot/tree/4_SpringMicroservices) monolith decomposition into two services with a gateway
 
-- [**5_Angular**](#1) Angular for web interface
+- [**5_Angular**](https://github.com/marekd6/ISA_Instruments_Spring_Boot/tree/5_Angular) Angular for web interface
 
 - [**6_Docker**](https://github.com/marekd6/ISA_Instruments_Spring_Boot/tree/6_Docker) deployment, external dbs
 
